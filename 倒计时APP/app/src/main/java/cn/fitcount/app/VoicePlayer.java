@@ -34,7 +34,7 @@ final class VoicePlayer {
         });
         try {
             String[] files = context.getAssets().list("audio");
-            if (files == null || files.length != 303) throw new IllegalStateException("Missing voice assets");
+            if (files == null || files.length != WorkoutClock.MAX_SECONDS + 3) throw new IllegalStateException("Missing voice assets");
             for (String file : files) {
                 try (AssetFileDescriptor fd = context.getAssets().openFd("audio/" + file)) {
                     int id = pool.load(fd, 1);

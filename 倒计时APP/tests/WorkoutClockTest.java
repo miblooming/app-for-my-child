@@ -7,7 +7,7 @@ public class WorkoutClockTest {
         if (!value) throw new AssertionError(message);
     }
     public static void main(String[] args) {
-        for (int total : new int[]{30,60,100,200,300}) {
+        for (int total : new int[]{30,60,100,200,300,400,500}) {
             WorkoutClock c = new WorkoutClock(); c.start(total, 500);
             check(c.phase(500) == WorkoutClock.Phase.READY, "ready starts immediately");
             check(c.phase(1499) == WorkoutClock.Phase.READY, "ready lasts one second");
@@ -67,6 +67,17 @@ public class WorkoutClockTest {
                 adaptive.start(30,0); adaptive.pause(ready/2); adaptive.resume(ready/2+5000);
                 check(adaptive.cue(ready+5000).equals("n003"),"natural intro pause resume");
             }
+        }
+        for (int total : new int[]{400,500}) {
+            WorkoutClock extended = new WorkoutClock(2200,1500); extended.start(total,0);
+            long boundary = extended.countdownStart() + (total-300)*1000L;
+            check(extended.cue(boundary-1).equals("n301"),"extended count before 300 boundary");
+            extended.pause(boundary-1);
+            check(extended.cue(boundary+99999).equals("n301"),"extended cue frozen during pause");
+            extended.resume(boundary+99999);
+            check(extended.cue(boundary+100000).equals("n300"),"extended resume crosses to existing voice pack");
+            extended.home(); extended.start(total==400?500:400,boundary+200000);
+            check(extended.remaining(boundary+200000)==(total==400?500:400),"switch extended presets resets full duration");
         }
         System.out.println("PASS: "+checks+" timeline assertions (all durations, every numeral, prepare, pause, resume, back, restart).");
     }

@@ -15,7 +15,7 @@ def main():
     assert len(data)==len(set(d['char'] for d in data))==2500
     assert all(1<=d['strokes']<=64 and len(d['words'])>=1 and len(d['pinyin'])>=1 for d in data)
     BUILD.mkdir(exist_ok=True);results=[]
-    for test in ['model','data','learning','audio','test-screen']:
+    for test in ['model','data','learning','audio','test-screen','letters','storage']:
         result=subprocess.run(['node',f'tests/{test}.test.cjs'],cwd=ROOT,text=True,encoding='utf-8',capture_output=True)
         print(result.stdout,end='');print(result.stderr,end='',file=sys.stderr);result.check_returncode()
         results.append({'suite':test,'passed':int(re.search(r'# pass (\d+)',result.stdout).group(1))})
@@ -37,13 +37,13 @@ def main():
     run(BT/'zipalign.exe','-f','-p','4','build/unsigned.apk','build/aligned.apk')
     signing=ROOT/'signing';signing.mkdir(exist_ok=True);key=signing/'ziya-local.jks'
     if not key.exists():run(JDK/'bin'/'keytool.exe','-genkeypair','-noprompt','-keystore',key,'-storepass','android','-keypass','android','-alias','ziya','-keyalg','RSA','-keysize','2048','-validity','10000','-dname','CN=Ziya Kids Personal App, O=Personal, C=CN')
-    out=BUILD/'ZiyaKids-v1.4.0.apk'
+    out=BUILD/'ZiyaKids-v1.5.1.apk'
     run(JDK/'bin'/'java.exe','-jar',BT/'lib'/'apksigner.jar','sign','--ks',key,'--ks-key-alias','ziya','--ks-pass','pass:android','--key-pass','pass:android','--out',out,BUILD/'aligned.apk')
     run(JDK/'bin'/'java.exe','-jar',BT/'lib'/'apksigner.jar','verify','--verbose',out)
-    run(BT/'zipalign.exe','-c','-p','4','build/ZiyaKids-v1.4.0.apk')
-    run(BT/'aapt2.exe','dump','badging','build/ZiyaKids-v1.4.0.apk')
+    run(BT/'zipalign.exe','-c','-p','4','build/ZiyaKids-v1.5.1.apk')
+    run(BT/'aapt2.exe','dump','badging','build/ZiyaKids-v1.5.1.apk')
     delivered=ROOT/'交付文件';delivered.mkdir(exist_ok=True)
-    apk=delivered/'字芽识字-v1.4.0.apk';shutil.copy2(out,apk)
+    apk=delivered/'字芽识字-v1.5.1.apk';shutil.copy2(out,apk)
     development=BUILD/'Codex开发资料';development.mkdir(parents=True,exist_ok=True)
     (development/'SHA256.txt').write_text(hashlib.sha256(apk.read_bytes()).hexdigest()+'  '+apk.name+'\n',encoding='utf-8')
     finalize(ROOT,apk,JDK/'bin'/'java.exe',BT/'lib'/'apksigner.jar')

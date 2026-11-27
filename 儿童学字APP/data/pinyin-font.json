@@ -1,0 +1,21 @@
+{
+  "family": "Andika",
+  "version": "7.000",
+  "source": "https://software.sil.org/downloads/r/andika/Andika-7.000.zip",
+  "sourceSHA256": "88ba6ea41ef4a8e5214b090df8fa2983be1babe4843efaa99cdb6078b0e2c070",
+  "featureDocumentation": "https://software.sil.org/andika/features/",
+  "license": "SIL Open Font License 1.1",
+  "unmodified": true,
+  "files": {
+    "Andika-Regular.woff2": {
+      "sha256": "bd46cba17fb1ee30023f88376810cee1787c918d34933e0d761485375e2c1bcb",
+      "bytes": 295740,
+      "archivePath": "Andika-7.000/web/Andika-Regular.woff2"
+    },
+    "ANDIKA-OFL.txt": {
+      "sha256": "fd0f044f061aa463fa1675a71fa0c229a067e2062c321c89e5f20965883f23b2",
+      "bytes": 4501,
+      "archivePath": "Andika-7.000/OFL.txt"
+    }
+  }
+}

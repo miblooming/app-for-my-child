@@ -1,0 +1,10 @@
+[
+  {"id":"start","text":"对局开始！","speaker":"Serena","language":"Chinese","instruct":"用自然、清晰的普通话，像棋赛播报员，开局语气轻快坚定。"},
+  {"id":"black-wins","text":"黑棋获胜！","speaker":"Serena","language":"Chinese","instruct":"用自然、清晰的普通话，像棋赛播报员，平稳明快地宣布胜负。"},
+  {"id":"white-wins","text":"白棋获胜！","speaker":"Serena","language":"Chinese","instruct":"用自然、清晰的普通话，像棋赛播报员，平稳明快地宣布胜负。"},
+  {"id":"black-sweep","text":"黑棋获胜，大胜全胜！","speaker":"Serena","language":"Chinese","instruct":"用自然、清晰的普通话，像棋赛播报员，稍有惊喜地宣布漂亮的胜局。"},
+  {"id":"white-sweep","text":"白棋获胜，大胜全胜！","speaker":"Serena","language":"Chinese","instruct":"用自然、清晰的普通话，像棋赛播报员，稍有惊喜地宣布漂亮的胜局。"},
+  {"id":"draw","text":"对局结束，双方战平。","speaker":"Serena","language":"Chinese","instruct":"用自然、清晰的普通话，像棋赛播报员，平静而友善。"},
+  {"id":"black-pass","text":"黑棋无棋可下，白棋继续。","speaker":"Serena","language":"Chinese","instruct":"用自然、清晰的普通话，平静而明确地提示跳过当前回合。"},
+  {"id":"white-pass","text":"白棋无棋可下，黑棋继续。","speaker":"Serena","language":"Chinese","instruct":"用自然、清晰的普通话，平静而明确地提示跳过当前回合。"}
+]

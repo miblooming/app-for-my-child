@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4eb">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>黑白翻转棋</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="engine.js" defer></script>
+  <script src="ai.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <h1>黑白翻转棋</h1>
+      </div>
+      <div class="header-actions">
+        <button class="help" type="button" id="sound" aria-label="声音设置">♪</button>
+        <button class="help" type="button" id="help" aria-label="玩法说明">?</button>
+      </div>
+    </header>
+
+    <section class="match" aria-label="对局状态">
+      <div class="match-mode" id="match-mode"></div>
+      <div class="scores">
+        <div class="score" id="black-card">
+          <span class="disc black" aria-hidden="true"></span>
+          <div class="score-name">
+            <strong>黑棋</strong>
+            <span id="black-player"></span>
+          </div>
+          <span class="score-number" id="black-count">2</span>
+        </div>
+        <div class="score" id="white-card">
+          <span class="disc white" aria-hidden="true"></span>
+          <div class="score-name">
+            <strong>白棋</strong>
+            <span id="white-player"></span>
+          </div>
+          <span class="score-number" id="white-count">2</span>
+        </div>
+      </div>
+      <div class="turn" role="status" aria-live="polite">
+        <div class="turn-title">
+          <span class="disc" id="turn-disc" aria-hidden="true" hidden></span>
+          <strong id="turn-label"></strong>
+        </div>
+        <span id="turn-detail"></span>
+      </div>
+    </section>
+
+    <section class="board-area" aria-label="棋盘">
+      <div class="board-frame">
+        <div class="columns" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span></div>
+        <div class="rows" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
+        <div id="board" class="board" role="group" aria-label="8 列 8 行，从 A1 到 H8"></div>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="legend-dot"></i>可落子</span>
+        <span><i class="legend-ring"></i>上一手</span>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button class="button secondary" id="undo" type="button" disabled><span aria-hidden="true">↶</span>悔棋</button>
+      <button class="button primary" id="new-game" type="button"><span aria-hidden="true">+</span>新对局</button>
+    </div>
+  </main>
+
+  <dialog id="setup" aria-labelledby="setup-title">
+    <form method="dialog">
+      <div class="dialog-heading">
+        <h2 id="setup-title">新对局</h2>
+        <button class="close" type="submit" value="cancel" formnovalidate aria-label="关闭">×</button>
+      </div>
+      <fieldset>
+        <legend>对战方式</legend>
+        <div class="segments">
+          <label><input type="radio" name="mode" value="computer" checked><span>人机对战</span></label>
+          <label><input type="radio" name="mode" value="local"><span>同屏双人</span></label>
+        </div>
+      </fieldset>
+      <div id="computer-options">
+        <fieldset>
+          <legend>电脑难度</legend>
+          <div class="segments">
+            <label><input type="radio" name="level" value="easy" checked><span>简单</span></label>
+            <label><input type="radio" name="level" value="hard"><span>困难</span></label>
+            <label><input type="radio" name="level" value="extreme"><span>极难</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>你的棋色</legend>
+          <div class="segments">
+            <label><input type="radio" name="color" value="1" checked><span>黑棋先手</span></label>
+            <label><input type="radio" name="color" value="2"><span>白棋后手</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <p id="reset-note" class="reset-note" hidden>开始后将结束当前对局。</p>
+      <button class="button primary dialog-action" type="submit" value="start">开始对局</button>
+    </form>
+  </dialog>
+
+  <dialog id="rules" aria-labelledby="rules-title">
+    <form method="dialog">
+      <div class="dialog-heading">
+        <h2 id="rules-title">玩法说明</h2>
+        <button class="close" type="submit" aria-label="关闭">×</button>
+      </div>
+      <ol class="rules">
+        <li>黑棋先行。点按带提示圆点的空格落子。</li>
+        <li>横、竖或斜线两端被同色棋子夹住时，中间连续的对方棋子会全部翻面。</li>
+        <li>无合法落点时自动跳过，提示和播报结束后由另一方继续。双方都无法落子时对局结束，棋子多的一方获胜，同数为平局。</li>
+        <li>双人对战每次悔棋撤销一步。人机对战悔棋会回到你上一次落子之前。</li>
+      </ol>
+      <button class="button primary dialog-action" type="submit">知道了</button>
+    </form>
+  </dialog>
+  <dialog id="sound-settings" aria-labelledby="sound-title">
+    <form method="dialog">
+      <div class="dialog-heading">
+        <h2 id="sound-title">声音设置</h2>
+        <button class="close" type="submit" aria-label="关闭">×</button>
+      </div>
+      <label class="sound-option"><span>背景音乐</span><input id="music-enabled" type="checkbox" checked></label>
+      <label class="sound-option"><span>落子音效与语音播报</span><input id="effects-enabled" type="checkbox" checked></label>
+      <p class="sound-credit">背景音乐《第一号吉诺佩迪》，Erik Satie 作曲，Kevin MacLeod（Incompetech）演奏，CC BY 4.0。落子音效来自 GNOME Reversi。播报使用 AI 合成语音。</p>
+    </form>
+  </dialog>
+</body>
+</html>

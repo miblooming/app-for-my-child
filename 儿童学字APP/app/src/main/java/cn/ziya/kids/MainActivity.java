@@ -19,18 +19,24 @@ import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+import java.util.Iterator;
 
-/** Local-only Android host. All lessons ship in assets; records use private preferences. */
+/** Local-only Android host. All lessons ship in assets; records use private SQLite rows; old preferences remain readable. */
 public final class MainActivity extends Activity {
     private static final int EXPORT = 101, IMPORT = 102, MAX_BACKUP = 32 * 1024 * 1024;
     private WebView web;
     private SharedPreferences preferences;
+    private SQLiteDatabase records;
     private String pendingExport;
     private VoicePlayer voicePlayer;
 
     @Override public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         preferences = getSharedPreferences("ziya-records", MODE_PRIVATE);
+        records=openOrCreateDatabase("ziya-records.db",MODE_PRIVATE,null);
+        records.execSQL("CREATE TABLE IF NOT EXISTS record_entries (key TEXT PRIMARY KEY, value TEXT NOT NULL)");
         FrameLayout root = new FrameLayout(this);
         root.setBackgroundColor(Color.rgb(248,247,242));
         root.setOnApplyWindowInsetsListener((view, insets) -> {
@@ -78,14 +84,34 @@ public final class MainActivity extends Activity {
     public final class RecordsBridge {
         @JavascriptInterface public void playAudio(String id,int token) {runOnUiThread(() -> {if(voicePlayer!=null)voicePlayer.play(id,token);});}
         @JavascriptInterface public void stopAudio() {runOnUiThread(() -> {if(voicePlayer!=null)voicePlayer.stop();});}
-        @JavascriptInterface public String loadState() { return preferences.getString("state", ""); }
-        @JavascriptInterface public boolean saveState(String text) {
+        @JavascriptInterface public synchronized String loadState() {
+            try(Cursor c=records.query("record_entries",new String[]{"value"},"key=?",new String[]{"state"},null,null,null)) {return c.moveToFirst()?c.getString(0):preferences.getString("state","");}
+        }
+        @JavascriptInterface public synchronized boolean saveState(String text) {
             try {
                 if (text == null || text.length() > MAX_BACKUP) return false;
                 JSONObject value = new JSONObject(text);
                 if (value.getInt("schema") != 1 || !"ziya-2500-v1".equals(value.getString("dataset")) || value.getJSONArray("rounds").length() == 0) return false;
-                return preferences.edit().putString("state",text).commit();
+                records.beginTransaction();
+                try {records.execSQL("INSERT OR REPLACE INTO record_entries (key,value) VALUES (?,?)",new Object[]{"state",text});records.delete("record_entries","key LIKE ?",new String[]{"patch:%"});records.setTransactionSuccessful();return true;}
+                finally {records.endTransaction();}
             } catch (Exception e) { Log.e("Ziya", "Unable to save records",e); return false; }
+        }
+        @JavascriptInterface public synchronized String loadChanges() {
+            JSONObject changes=new JSONObject();
+            try(Cursor c=records.query("record_entries",new String[]{"key","value"},"key LIKE ?",new String[]{"patch:%"},null,null,null)) {
+                while(c.moveToNext())changes.put(c.getString(0).substring(6),new org.json.JSONTokener(c.getString(1)).nextValue());return changes.toString();
+            }catch(Exception e){Log.e("Ziya","Unable to read changes",e);return "invalid";}
+        }
+        @JavascriptInterface public synchronized boolean saveChanges(String text) {
+            try {
+                if(text==null||text.length()>MAX_BACKUP)return false;
+                JSONObject changes=new JSONObject(text);records.beginTransaction();
+                try {
+                    Iterator<String> keys=changes.keys();while(keys.hasNext()){String key=keys.next();if(!key.matches("[cl]/(k/[1-9][0-9]*/[^/]{1,12}|o/[A-Za-z]+|r/[1-9][0-9]*|end/[1-9][0-9]*)"))return false;Object entry=changes.get(key);String encoded=entry instanceof String?JSONObject.quote((String)entry):entry.toString();records.execSQL("INSERT OR REPLACE INTO record_entries (key,value) VALUES (?,?)",new Object[]{"patch:"+key,encoded});}
+                    records.setTransactionSuccessful();return true;
+                }finally {records.endTransaction();}
+            }catch(Exception e){Log.e("Ziya","Unable to save changes",e);return false;}
         }
         @JavascriptInterface public void exportBackup(String text,String filename) {
             if (text == null || text.getBytes(StandardCharsets.UTF_8).length > MAX_BACKUP) { message("备份过大，无法导出"); return; }
@@ -150,6 +176,7 @@ public final class MainActivity extends Activity {
     @Override protected void onDestroy() {
         if(voicePlayer!=null){voicePlayer.stop();voicePlayer=null;}
         if(web!=null) {web.removeJavascriptInterface("Android");web.destroy();web=null;}
+        if(records!=null){records.close();records=null;}
         super.onDestroy();
     }
     @Override protected void onPause() {if(voicePlayer!=null)voicePlayer.stop();super.onPause();}

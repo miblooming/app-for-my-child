@@ -24,7 +24,7 @@
 
 ```text
 app-for-my-child/
-├── 倒计时APP/          # 原生 Java Android 应用、303 段离线语音
+├── 倒计时APP/          # 原生 Java Android 应用、503 段离线语音
 ├── 儿童学字APP/        # Android WebView 应用、2,500 字字库与离线音频
 ├── 儿童编程/           # Phaser + TypeScript 游戏、Capacitor Android、53 段离线童声
 ├── README.md

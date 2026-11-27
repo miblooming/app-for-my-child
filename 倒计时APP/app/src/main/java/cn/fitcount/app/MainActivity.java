@@ -157,6 +157,8 @@ public final class MainActivity extends Activity {
         content.addView(durationCard(100, "找到运动节奏", false, false), lp(-1, 72, 12));
         content.addView(durationCard(200, "让坚持多一点", false, false), lp(-1, 72, 10));
         content.addView(durationCard(300, "五分钟全力以赴", false, false), lp(-1, 72, 10));
+        content.addView(durationCard(400, "持续发力，稳住节奏", false, false), lp(-1, 72, 10));
+        content.addView(durationCard(500, "更长一刻，继续挑战", false, false), lp(-1, 72, 10));
 
         String footer = voiceFailed ? "语音加载失败，请退出并重新打开 APP" : loaded ? "AI 合成教练语音  ·  离线可用" : "正在准备离线语音…";
         TextView foot = text(footer, 11, voiceFailed ? 0xffffb18c : MUTED, false);

@@ -4,6 +4,7 @@ package cn.fitcount.app;
 public final class WorkoutClock {
     public enum Phase { HOME, READY, THREE, TWO, ONE, GO, TRAINING, SUCCESS }
     public static final long COUNTDOWN_START = 4800L;
+    public static final int MAX_SECONDS = 500;
     private final long readyDuration;
     private final long countdownStart;
     private int total;
@@ -22,7 +23,7 @@ public final class WorkoutClock {
     public long countdownStart() { return countdownStart; }
 
     public void start(int seconds, long now) {
-        if (seconds != 30 && seconds != 60 && seconds != 100 && seconds != 200 && seconds != 300)
+        if (seconds != 30 && seconds != 60 && seconds != 100 && seconds != 200 && seconds != 300 && seconds != 400 && seconds != 500)
             throw new IllegalArgumentException("Unsupported duration");
         total = seconds;
         origin = now;

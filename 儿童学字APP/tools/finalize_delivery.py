@@ -19,8 +19,14 @@ def finalize(root,apk,java,signer):
             name='assets/www/audio/'+ident+'.mp3'
             assert archive.getinfo(name).compress_type==zipfile.ZIP_STORED
             assert hashlib.sha256(archive.read(name)).hexdigest()==entry['sha256'],ident
-        for name in ['index.html','app.js','model.js','styles.css','audio-player.js']:
+        for name in ['index.html','app.js','model.js','styles.css','audio-player.js','phonetics.js','state-store.js','licenses.js']:
             assert archive.read('assets/www/'+name)==(root/'app/src/main/assets/www'/name).read_bytes(),name
+        font=json.loads((root/'data/pinyin-font.json').read_text(encoding='utf-8'))
+        for filename,entry in font['files'].items():
+            folder='fonts' if filename.endswith('.woff2') else 'licenses'
+            asset='assets/www/'+folder+'/'+filename
+            assert hashlib.sha256(archive.read(asset)).hexdigest()==entry['sha256'],filename
+            assert archive.read(asset)==(root/'app/src/main/assets/www'/folder/filename).read_bytes(),filename
     # All resolved source and destination paths are checked before deleting or moving.
     stale=list(delivery.iterdir());legacy=development/'旧交付开发资料';moves=[];deletes=[]
     for path in stale:
@@ -36,7 +42,7 @@ def finalize(root,apk,java,signer):
     for path in deletes:path.unlink()
     digest=hashlib.sha256(apk.read_bytes()).hexdigest()
     ui=root/'build'/'ui-test-report.json';logic=root/'build'/'logic-test-report.json'
-    report={'apk':apk.name,'sha256':digest,'certificateSHA256':cert,'upgradeCertificateMatches':True if previous else None,'previousRelease':previous[-1].name if previous else None,'audioFiles':2547,'audioHashesMatchManifest':True,'appResourcesMatchSource':True,'androidDeviceTested':False}
+    report={'apk':apk.name,'sha256':digest,'certificateSHA256':cert,'upgradeCertificateMatches':True if previous else None,'previousRelease':previous[-1].name if previous else None,'audioFiles':2547,'audioHashesMatchManifest':True,'appResourcesMatchSource':True,'androidDeviceTested':False,'pinyinFont':font['family']+' '+font['version'],'pinyinFontHashesMatchSource':True}
     if ui.exists():report['browserChecksPassed']=json.loads(ui.read_text(encoding='utf-8'))['passed']
     if logic.exists():report['logicalChecksPassed']=json.loads(logic.read_text(encoding='utf-8'))['passed']
     (development/'安装包核验结果.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')

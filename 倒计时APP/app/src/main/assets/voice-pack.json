@@ -1819,6 +1819,1206 @@
       "tempo": 1.0
     },
     {
+      "file": "n301.wav",
+      "seconds": 0.8987,
+      "nativeSeconds": 0.8987,
+      "tempo": 1.0
+    },
+    {
+      "file": "n302.wav",
+      "seconds": 0.7995,
+      "nativeSeconds": 0.7995,
+      "tempo": 1.0
+    },
+    {
+      "file": "n303.wav",
+      "seconds": 0.93,
+      "nativeSeconds": 0.9785,
+      "tempo": 1.0636
+    },
+    {
+      "file": "n304.wav",
+      "seconds": 0.8986,
+      "nativeSeconds": 0.8986,
+      "tempo": 1.0
+    },
+    {
+      "file": "n305.wav",
+      "seconds": 0.9145,
+      "nativeSeconds": 1.0942,
+      "tempo": 1.1894
+    },
+    {
+      "file": "n306.wav",
+      "seconds": 0.7371,
+      "nativeSeconds": 0.7371,
+      "tempo": 1.0
+    },
+    {
+      "file": "n307.wav",
+      "seconds": 0.8986,
+      "nativeSeconds": 0.8986,
+      "tempo": 1.0
+    },
+    {
+      "file": "n308.wav",
+      "seconds": 0.8184,
+      "nativeSeconds": 0.8184,
+      "tempo": 1.0
+    },
+    {
+      "file": "n309.wav",
+      "seconds": 0.9222,
+      "nativeSeconds": 0.9784,
+      "tempo": 1.0635
+    },
+    {
+      "file": "n310.wav",
+      "seconds": 0.931,
+      "nativeSeconds": 0.9789,
+      "tempo": 1.064
+    },
+    {
+      "file": "n311.wav",
+      "seconds": 0.9147,
+      "nativeSeconds": 1.2985,
+      "tempo": 1.4115
+    },
+    {
+      "file": "n312.wav",
+      "seconds": 0.9127,
+      "nativeSeconds": 1.0545,
+      "tempo": 1.1462
+    },
+    {
+      "file": "n313.wav",
+      "seconds": 0.9197,
+      "nativeSeconds": 0.9655,
+      "tempo": 1.0495
+    },
+    {
+      "file": "n314.wav",
+      "seconds": 0.9222,
+      "nativeSeconds": 1.0568,
+      "tempo": 1.1487
+    },
+    {
+      "file": "n315.wav",
+      "seconds": 0.9287,
+      "nativeSeconds": 1.1387,
+      "tempo": 1.2377
+    },
+    {
+      "file": "n316.wav",
+      "seconds": 0.8187,
+      "nativeSeconds": 0.8187,
+      "tempo": 1.0
+    },
+    {
+      "file": "n317.wav",
+      "seconds": 0.9263,
+      "nativeSeconds": 1.0586,
+      "tempo": 1.1507
+    },
+    {
+      "file": "n318.wav",
+      "seconds": 0.9166,
+      "nativeSeconds": 1.1044,
+      "tempo": 1.2005
+    },
+    {
+      "file": "n319.wav",
+      "seconds": 0.9101,
+      "nativeSeconds": 1.2688,
+      "tempo": 1.3791
+    },
+    {
+      "file": "n320.wav",
+      "seconds": 0.9149,
+      "nativeSeconds": 1.0271,
+      "tempo": 1.1164
+    },
+    {
+      "file": "n321.wav",
+      "seconds": 0.934,
+      "nativeSeconds": 0.9789,
+      "tempo": 1.064
+    },
+    {
+      "file": "n322.wav",
+      "seconds": 0.9177,
+      "nativeSeconds": 1.1388,
+      "tempo": 1.2379
+    },
+    {
+      "file": "n323.wav",
+      "seconds": 0.926,
+      "nativeSeconds": 1.1245,
+      "tempo": 1.2222
+    },
+    {
+      "file": "n324.wav",
+      "seconds": 0.9183,
+      "nativeSeconds": 0.9467,
+      "tempo": 1.029
+    },
+    {
+      "file": "n325.wav",
+      "seconds": 0.9319,
+      "nativeSeconds": 1.1856,
+      "tempo": 1.2887
+    },
+    {
+      "file": "n326.wav",
+      "seconds": 0.9217,
+      "nativeSeconds": 1.1264,
+      "tempo": 1.2243
+    },
+    {
+      "file": "n327.wav",
+      "seconds": 0.9342,
+      "nativeSeconds": 0.9786,
+      "tempo": 1.0637
+    },
+    {
+      "file": "n328.wav",
+      "seconds": 0.9192,
+      "nativeSeconds": 1.4939,
+      "tempo": 1.6238
+    },
+    {
+      "file": "n329.wav",
+      "seconds": 0.913,
+      "nativeSeconds": 0.9771,
+      "tempo": 1.062
+    },
+    {
+      "file": "n330.wav",
+      "seconds": 0.912,
+      "nativeSeconds": 1.2855,
+      "tempo": 1.3973
+    },
+    {
+      "file": "n331.wav",
+      "seconds": 0.918,
+      "nativeSeconds": 1.122,
+      "tempo": 1.2195
+    },
+    {
+      "file": "n332.wav",
+      "seconds": 0.9132,
+      "nativeSeconds": 1.0108,
+      "tempo": 1.0986
+    },
+    {
+      "file": "n333.wav",
+      "seconds": 0.935,
+      "nativeSeconds": 1.1386,
+      "tempo": 1.2376
+    },
+    {
+      "file": "n334.wav",
+      "seconds": 0.9279,
+      "nativeSeconds": 0.9703,
+      "tempo": 1.0547
+    },
+    {
+      "file": "n335.wav",
+      "seconds": 0.9232,
+      "nativeSeconds": 1.2186,
+      "tempo": 1.3246
+    },
+    {
+      "file": "n336.wav",
+      "seconds": 0.9283,
+      "nativeSeconds": 1.1386,
+      "tempo": 1.2376
+    },
+    {
+      "file": "n337.wav",
+      "seconds": 0.9288,
+      "nativeSeconds": 1.4471,
+      "tempo": 1.5729
+    },
+    {
+      "file": "n338.wav",
+      "seconds": 0.9077,
+      "nativeSeconds": 1.0507,
+      "tempo": 1.142
+    },
+    {
+      "file": "n339.wav",
+      "seconds": 0.9137,
+      "nativeSeconds": 1.1035,
+      "tempo": 1.1995
+    },
+    {
+      "file": "n340.wav",
+      "seconds": 0.8641,
+      "nativeSeconds": 0.8641,
+      "tempo": 1.0
+    },
+    {
+      "file": "n341.wav",
+      "seconds": 0.9277,
+      "nativeSeconds": 1.0586,
+      "tempo": 1.1506
+    },
+    {
+      "file": "n342.wav",
+      "seconds": 0.9223,
+      "nativeSeconds": 1.0585,
+      "tempo": 1.1506
+    },
+    {
+      "file": "n343.wav",
+      "seconds": 0.9275,
+      "nativeSeconds": 1.0587,
+      "tempo": 1.1507
+    },
+    {
+      "file": "n344.wav",
+      "seconds": 0.9178,
+      "nativeSeconds": 1.1832,
+      "tempo": 1.2861
+    },
+    {
+      "file": "n345.wav",
+      "seconds": 0.9084,
+      "nativeSeconds": 1.0586,
+      "tempo": 1.1507
+    },
+    {
+      "file": "n346.wav",
+      "seconds": 0.8063,
+      "nativeSeconds": 0.8063,
+      "tempo": 1.0
+    },
+    {
+      "file": "n347.wav",
+      "seconds": 0.9283,
+      "nativeSeconds": 1.3471,
+      "tempo": 1.4643
+    },
+    {
+      "file": "n348.wav",
+      "seconds": 0.9113,
+      "nativeSeconds": 1.1387,
+      "tempo": 1.2377
+    },
+    {
+      "file": "n349.wav",
+      "seconds": 0.9152,
+      "nativeSeconds": 1.2624,
+      "tempo": 1.3721
+    },
+    {
+      "file": "n350.wav",
+      "seconds": 0.9216,
+      "nativeSeconds": 0.9785,
+      "tempo": 1.0636
+    },
+    {
+      "file": "n351.wav",
+      "seconds": 0.9177,
+      "nativeSeconds": 1.2022,
+      "tempo": 1.3067
+    },
+    {
+      "file": "n352.wav",
+      "seconds": 0.7963,
+      "nativeSeconds": 0.7963,
+      "tempo": 1.0
+    },
+    {
+      "file": "n353.wav",
+      "seconds": 0.9206,
+      "nativeSeconds": 0.9642,
+      "tempo": 1.0481
+    },
+    {
+      "file": "n354.wav",
+      "seconds": 0.9256,
+      "nativeSeconds": 1.0586,
+      "tempo": 1.1507
+    },
+    {
+      "file": "n355.wav",
+      "seconds": 0.925,
+      "nativeSeconds": 1.1386,
+      "tempo": 1.2376
+    },
+    {
+      "file": "n356.wav",
+      "seconds": 0.9133,
+      "nativeSeconds": 1.0574,
+      "tempo": 1.1493
+    },
+    {
+      "file": "n357.wav",
+      "seconds": 0.9177,
+      "nativeSeconds": 1.0462,
+      "tempo": 1.1371
+    },
+    {
+      "file": "n358.wav",
+      "seconds": 0.9105,
+      "nativeSeconds": 0.943,
+      "tempo": 1.025
+    },
+    {
+      "file": "n359.wav",
+      "seconds": 0.9195,
+      "nativeSeconds": 1.1387,
+      "tempo": 1.2377
+    },
+    {
+      "file": "n360.wav",
+      "seconds": 0.898,
+      "nativeSeconds": 0.898,
+      "tempo": 1.0
+    },
+    {
+      "file": "n361.wav",
+      "seconds": 0.9199,
+      "nativeSeconds": 1.1318,
+      "tempo": 1.2303
+    },
+    {
+      "file": "n362.wav",
+      "seconds": 0.9176,
+      "nativeSeconds": 1.0586,
+      "tempo": 1.1507
+    },
+    {
+      "file": "n363.wav",
+      "seconds": 0.9318,
+      "nativeSeconds": 1.2988,
+      "tempo": 1.4118
+    },
+    {
+      "file": "n364.wav",
+      "seconds": 0.9343,
+      "nativeSeconds": 1.0586,
+      "tempo": 1.1507
+    },
+    {
+      "file": "n365.wav",
+      "seconds": 0.922,
+      "nativeSeconds": 1.219,
+      "tempo": 1.325
+    },
+    {
+      "file": "n366.wav",
+      "seconds": 0.9187,
+      "nativeSeconds": 1.0585,
+      "tempo": 1.1506
+    },
+    {
+      "file": "n367.wav",
+      "seconds": 0.8826,
+      "nativeSeconds": 0.8826,
+      "tempo": 1.0
+    },
+    {
+      "file": "n368.wav",
+      "seconds": 0.8593,
+      "nativeSeconds": 0.8593,
+      "tempo": 1.0
+    },
+    {
+      "file": "n369.wav",
+      "seconds": 0.924,
+      "nativeSeconds": 1.3787,
+      "tempo": 1.4986
+    },
+    {
+      "file": "n370.wav",
+      "seconds": 0.9062,
+      "nativeSeconds": 0.9469,
+      "tempo": 1.0292
+    },
+    {
+      "file": "n371.wav",
+      "seconds": 0.9229,
+      "nativeSeconds": 0.9787,
+      "tempo": 1.0638
+    },
+    {
+      "file": "n372.wav",
+      "seconds": 0.9215,
+      "nativeSeconds": 0.9785,
+      "tempo": 1.0636
+    },
+    {
+      "file": "n373.wav",
+      "seconds": 0.9213,
+      "nativeSeconds": 0.978,
+      "tempo": 1.0631
+    },
+    {
+      "file": "n374.wav",
+      "seconds": 0.9225,
+      "nativeSeconds": 1.1125,
+      "tempo": 1.2093
+    },
+    {
+      "file": "n375.wav",
+      "seconds": 0.918,
+      "nativeSeconds": 1.1386,
+      "tempo": 1.2376
+    },
+    {
+      "file": "n376.wav",
+      "seconds": 0.9309,
+      "nativeSeconds": 1.0585,
+      "tempo": 1.1506
+    },
+    {
+      "file": "n377.wav",
+      "seconds": 0.8987,
+      "nativeSeconds": 0.8987,
+      "tempo": 1.0
+    },
+    {
+      "file": "n378.wav",
+      "seconds": 0.909,
+      "nativeSeconds": 1.2144,
+      "tempo": 1.32
+    },
+    {
+      "file": "n379.wav",
+      "seconds": 0.9178,
+      "nativeSeconds": 1.0864,
+      "tempo": 1.1809
+    },
+    {
+      "file": "n380.wav",
+      "seconds": 0.9226,
+      "nativeSeconds": 1.2168,
+      "tempo": 1.3226
+    },
+    {
+      "file": "n381.wav",
+      "seconds": 0.9263,
+      "nativeSeconds": 1.2777,
+      "tempo": 1.3889
+    },
+    {
+      "file": "n382.wav",
+      "seconds": 0.9121,
+      "nativeSeconds": 1.0325,
+      "tempo": 1.1223
+    },
+    {
+      "file": "n383.wav",
+      "seconds": 0.9207,
+      "nativeSeconds": 1.1316,
+      "tempo": 1.23
+    },
+    {
+      "file": "n384.wav",
+      "seconds": 0.9112,
+      "nativeSeconds": 1.1385,
+      "tempo": 1.2375
+    },
+    {
+      "file": "n385.wav",
+      "seconds": 0.9177,
+      "nativeSeconds": 1.5844,
+      "tempo": 1.7221
+    },
+    {
+      "file": "n386.wav",
+      "seconds": 0.8987,
+      "nativeSeconds": 0.8987,
+      "tempo": 1.0
+    },
+    {
+      "file": "n387.wav",
+      "seconds": 0.9131,
+      "nativeSeconds": 0.9425,
+      "tempo": 1.0245
+    },
+    {
+      "file": "n388.wav",
+      "seconds": 0.9062,
+      "nativeSeconds": 1.5067,
+      "tempo": 1.6377
+    },
+    {
+      "file": "n389.wav",
+      "seconds": 0.9167,
+      "nativeSeconds": 1.1215,
+      "tempo": 1.219
+    },
+    {
+      "file": "n390.wav",
+      "seconds": 0.9179,
+      "nativeSeconds": 1.1996,
+      "tempo": 1.3039
+    },
+    {
+      "file": "n391.wav",
+      "seconds": 0.9241,
+      "nativeSeconds": 1.1235,
+      "tempo": 1.2212
+    },
+    {
+      "file": "n392.wav",
+      "seconds": 0.9149,
+      "nativeSeconds": 1.2129,
+      "tempo": 1.3184
+    },
+    {
+      "file": "n393.wav",
+      "seconds": 0.9204,
+      "nativeSeconds": 1.0282,
+      "tempo": 1.1176
+    },
+    {
+      "file": "n394.wav",
+      "seconds": 0.9061,
+      "nativeSeconds": 1.2953,
+      "tempo": 1.4079
+    },
+    {
+      "file": "n395.wav",
+      "seconds": 0.9198,
+      "nativeSeconds": 1.0912,
+      "tempo": 1.1861
+    },
+    {
+      "file": "n396.wav",
+      "seconds": 0.9179,
+      "nativeSeconds": 1.1033,
+      "tempo": 1.1993
+    },
+    {
+      "file": "n397.wav",
+      "seconds": 0.9147,
+      "nativeSeconds": 0.9484,
+      "tempo": 1.0309
+    },
+    {
+      "file": "n398.wav",
+      "seconds": 0.9195,
+      "nativeSeconds": 1.1913,
+      "tempo": 1.2949
+    },
+    {
+      "file": "n399.wav",
+      "seconds": 0.926,
+      "nativeSeconds": 1.0588,
+      "tempo": 1.1509
+    },
+    {
+      "file": "n400.wav",
+      "seconds": 0.739,
+      "nativeSeconds": 0.739,
+      "tempo": 1.0
+    },
+    {
+      "file": "n401.wav",
+      "seconds": 0.8186,
+      "nativeSeconds": 0.8186,
+      "tempo": 1.0
+    },
+    {
+      "file": "n402.wav",
+      "seconds": 0.8156,
+      "nativeSeconds": 0.8156,
+      "tempo": 1.0
+    },
+    {
+      "file": "n403.wav",
+      "seconds": 0.6592,
+      "nativeSeconds": 0.6592,
+      "tempo": 1.0
+    },
+    {
+      "file": "n404.wav",
+      "seconds": 0.9228,
+      "nativeSeconds": 1.0378,
+      "tempo": 1.128
+    },
+    {
+      "file": "n405.wav",
+      "seconds": 0.9087,
+      "nativeSeconds": 1.0241,
+      "tempo": 1.1132
+    },
+    {
+      "file": "n406.wav",
+      "seconds": 0.7108,
+      "nativeSeconds": 0.7108,
+      "tempo": 1.0
+    },
+    {
+      "file": "n407.wav",
+      "seconds": 0.923,
+      "nativeSeconds": 1.1389,
+      "tempo": 1.238
+    },
+    {
+      "file": "n408.wav",
+      "seconds": 0.8809,
+      "nativeSeconds": 0.8809,
+      "tempo": 1.0
+    },
+    {
+      "file": "n409.wav",
+      "seconds": 0.919,
+      "nativeSeconds": 0.9785,
+      "tempo": 1.0636
+    },
+    {
+      "file": "n410.wav",
+      "seconds": 0.9158,
+      "nativeSeconds": 0.9431,
+      "tempo": 1.0251
+    },
+    {
+      "file": "n411.wav",
+      "seconds": 0.9303,
+      "nativeSeconds": 1.1385,
+      "tempo": 1.2375
+    },
+    {
+      "file": "n412.wav",
+      "seconds": 0.9185,
+      "nativeSeconds": 0.9565,
+      "tempo": 1.0397
+    },
+    {
+      "file": "n413.wav",
+      "seconds": 0.8987,
+      "nativeSeconds": 0.8987,
+      "tempo": 1.0
+    },
+    {
+      "file": "n414.wav",
+      "seconds": 0.8569,
+      "nativeSeconds": 0.8569,
+      "tempo": 1.0
+    },
+    {
+      "file": "n415.wav",
+      "seconds": 0.9284,
+      "nativeSeconds": 0.9788,
+      "tempo": 1.0639
+    },
+    {
+      "file": "n416.wav",
+      "seconds": 0.9121,
+      "nativeSeconds": 0.9573,
+      "tempo": 1.0405
+    },
+    {
+      "file": "n417.wav",
+      "seconds": 0.9154,
+      "nativeSeconds": 1.1342,
+      "tempo": 1.2328
+    },
+    {
+      "file": "n418.wav",
+      "seconds": 0.9255,
+      "nativeSeconds": 1.1105,
+      "tempo": 1.2071
+    },
+    {
+      "file": "n419.wav",
+      "seconds": 0.9259,
+      "nativeSeconds": 1.0946,
+      "tempo": 1.1898
+    },
+    {
+      "file": "n420.wav",
+      "seconds": 0.8188,
+      "nativeSeconds": 0.8188,
+      "tempo": 1.0
+    },
+    {
+      "file": "n421.wav",
+      "seconds": 0.9093,
+      "nativeSeconds": 1.1052,
+      "tempo": 1.2013
+    },
+    {
+      "file": "n422.wav",
+      "seconds": 0.9287,
+      "nativeSeconds": 0.9788,
+      "tempo": 1.0639
+    },
+    {
+      "file": "n423.wav",
+      "seconds": 0.8599,
+      "nativeSeconds": 0.8599,
+      "tempo": 1.0
+    },
+    {
+      "file": "n424.wav",
+      "seconds": 0.8986,
+      "nativeSeconds": 0.8986,
+      "tempo": 1.0
+    },
+    {
+      "file": "n425.wav",
+      "seconds": 0.9054,
+      "nativeSeconds": 1.118,
+      "tempo": 1.2153
+    },
+    {
+      "file": "n426.wav",
+      "seconds": 0.9326,
+      "nativeSeconds": 0.9788,
+      "tempo": 1.0639
+    },
+    {
+      "file": "n427.wav",
+      "seconds": 0.8116,
+      "nativeSeconds": 0.8116,
+      "tempo": 1.0
+    },
+    {
+      "file": "n428.wav",
+      "seconds": 0.8708,
+      "nativeSeconds": 0.8708,
+      "tempo": 1.0
+    },
+    {
+      "file": "n429.wav",
+      "seconds": 0.8768,
+      "nativeSeconds": 0.8768,
+      "tempo": 1.0
+    },
+    {
+      "file": "n430.wav",
+      "seconds": 0.9283,
+      "nativeSeconds": 0.9789,
+      "tempo": 1.064
+    },
+    {
+      "file": "n431.wav",
+      "seconds": 0.9197,
+      "nativeSeconds": 0.9703,
+      "tempo": 1.0547
+    },
+    {
+      "file": "n432.wav",
+      "seconds": 0.7952,
+      "nativeSeconds": 0.7952,
+      "tempo": 1.0
+    },
+    {
+      "file": "n433.wav",
+      "seconds": 0.882,
+      "nativeSeconds": 0.882,
+      "tempo": 1.0
+    },
+    {
+      "file": "n434.wav",
+      "seconds": 0.9277,
+      "nativeSeconds": 0.9787,
+      "tempo": 1.0638
+    },
+    {
+      "file": "n435.wav",
+      "seconds": 0.912,
+      "nativeSeconds": 1.1067,
+      "tempo": 1.2029
+    },
+    {
+      "file": "n436.wav",
+      "seconds": 0.8986,
+      "nativeSeconds": 0.8986,
+      "tempo": 1.0
+    },
+    {
+      "file": "n437.wav",
+      "seconds": 0.925,
+      "nativeSeconds": 1.0209,
+      "tempo": 1.1096
+    },
+    {
+      "file": "n438.wav",
+      "seconds": 0.9133,
+      "nativeSeconds": 0.9731,
+      "tempo": 1.0577
+    },
+    {
+      "file": "n439.wav",
+      "seconds": 0.9166,
+      "nativeSeconds": 1.095,
+      "tempo": 1.1902
+    },
+    {
+      "file": "n440.wav",
+      "seconds": 0.9136,
+      "nativeSeconds": 0.9491,
+      "tempo": 1.0317
+    },
+    {
+      "file": "n441.wav",
+      "seconds": 0.92,
+      "nativeSeconds": 0.9424,
+      "tempo": 1.0243
+    },
+    {
+      "file": "n442.wav",
+      "seconds": 0.9207,
+      "nativeSeconds": 0.9369,
+      "tempo": 1.0184
+    },
+    {
+      "file": "n443.wav",
+      "seconds": 0.9311,
+      "nativeSeconds": 1.1387,
+      "tempo": 1.2377
+    },
+    {
+      "file": "n444.wav",
+      "seconds": 0.8986,
+      "nativeSeconds": 0.8986,
+      "tempo": 1.0
+    },
+    {
+      "file": "n445.wav",
+      "seconds": 0.9117,
+      "nativeSeconds": 1.1092,
+      "tempo": 1.2057
+    },
+    {
+      "file": "n446.wav",
+      "seconds": 0.8658,
+      "nativeSeconds": 0.8658,
+      "tempo": 1.0
+    },
+    {
+      "file": "n447.wav",
+      "seconds": 0.9177,
+      "nativeSeconds": 0.938,
+      "tempo": 1.0195
+    },
+    {
+      "file": "n448.wav",
+      "seconds": 0.921,
+      "nativeSeconds": 0.9786,
+      "tempo": 1.0637
+    },
+    {
+      "file": "n449.wav",
+      "seconds": 0.9151,
+      "nativeSeconds": 1.0585,
+      "tempo": 1.1506
+    },
+    {
+      "file": "n450.wav",
+      "seconds": 0.8989,
+      "nativeSeconds": 0.8989,
+      "tempo": 1.0
+    },
+    {
+      "file": "n451.wav",
+      "seconds": 0.8988,
+      "nativeSeconds": 0.8988,
+      "tempo": 1.0
+    },
+    {
+      "file": "n452.wav",
+      "seconds": 0.9186,
+      "nativeSeconds": 0.9413,
+      "tempo": 1.0232
+    },
+    {
+      "file": "n453.wav",
+      "seconds": 0.8988,
+      "nativeSeconds": 0.8988,
+      "tempo": 1.0
+    },
+    {
+      "file": "n454.wav",
+      "seconds": 0.9347,
+      "nativeSeconds": 0.9787,
+      "tempo": 1.0638
+    },
+    {
+      "file": "n455.wav",
+      "seconds": 0.911,
+      "nativeSeconds": 1.04,
+      "tempo": 1.1304
+    },
+    {
+      "file": "n456.wav",
+      "seconds": 0.8844,
+      "nativeSeconds": 0.8844,
+      "tempo": 1.0
+    },
+    {
+      "file": "n457.wav",
+      "seconds": 0.9165,
+      "nativeSeconds": 1.1093,
+      "tempo": 1.2058
+    },
+    {
+      "file": "n458.wav",
+      "seconds": 0.913,
+      "nativeSeconds": 1.0237,
+      "tempo": 1.1128
+    },
+    {
+      "file": "n459.wav",
+      "seconds": 0.9113,
+      "nativeSeconds": 1.0453,
+      "tempo": 1.1362
+    },
+    {
+      "file": "n460.wav",
+      "seconds": 0.9068,
+      "nativeSeconds": 0.9763,
+      "tempo": 1.0612
+    },
+    {
+      "file": "n461.wav",
+      "seconds": 0.8187,
+      "nativeSeconds": 0.8187,
+      "tempo": 1.0
+    },
+    {
+      "file": "n462.wav",
+      "seconds": 0.8855,
+      "nativeSeconds": 0.8855,
+      "tempo": 1.0
+    },
+    {
+      "file": "n463.wav",
+      "seconds": 0.9201,
+      "nativeSeconds": 1.0584,
+      "tempo": 1.1505
+    },
+    {
+      "file": "n464.wav",
+      "seconds": 0.9279,
+      "nativeSeconds": 1.203,
+      "tempo": 1.3077
+    },
+    {
+      "file": "n465.wav",
+      "seconds": 0.9119,
+      "nativeSeconds": 0.9501,
+      "tempo": 1.0327
+    },
+    {
+      "file": "n466.wav",
+      "seconds": 0.913,
+      "nativeSeconds": 1.2732,
+      "tempo": 1.3839
+    },
+    {
+      "file": "n467.wav",
+      "seconds": 0.889,
+      "nativeSeconds": 0.889,
+      "tempo": 1.0
+    },
+    {
+      "file": "n468.wav",
+      "seconds": 0.9183,
+      "nativeSeconds": 0.9787,
+      "tempo": 1.0638
+    },
+    {
+      "file": "n469.wav",
+      "seconds": 0.9068,
+      "nativeSeconds": 1.1385,
+      "tempo": 1.2375
+    },
+    {
+      "file": "n470.wav",
+      "seconds": 0.926,
+      "nativeSeconds": 0.9786,
+      "tempo": 1.0637
+    },
+    {
+      "file": "n471.wav",
+      "seconds": 0.9179,
+      "nativeSeconds": 0.9785,
+      "tempo": 1.0636
+    },
+    {
+      "file": "n472.wav",
+      "seconds": 0.8636,
+      "nativeSeconds": 0.8636,
+      "tempo": 1.0
+    },
+    {
+      "file": "n473.wav",
+      "seconds": 0.9216,
+      "nativeSeconds": 1.0318,
+      "tempo": 1.1216
+    },
+    {
+      "file": "n474.wav",
+      "seconds": 0.9167,
+      "nativeSeconds": 1.0097,
+      "tempo": 1.0976
+    },
+    {
+      "file": "n475.wav",
+      "seconds": 0.919,
+      "nativeSeconds": 1.0588,
+      "tempo": 1.1509
+    },
+    {
+      "file": "n476.wav",
+      "seconds": 0.8671,
+      "nativeSeconds": 0.8671,
+      "tempo": 1.0
+    },
+    {
+      "file": "n477.wav",
+      "seconds": 0.9137,
+      "nativeSeconds": 1.1126,
+      "tempo": 1.2093
+    },
+    {
+      "file": "n478.wav",
+      "seconds": 0.8776,
+      "nativeSeconds": 0.8776,
+      "tempo": 1.0
+    },
+    {
+      "file": "n479.wav",
+      "seconds": 0.9223,
+      "nativeSeconds": 1.0586,
+      "tempo": 1.1507
+    },
+    {
+      "file": "n480.wav",
+      "seconds": 0.9153,
+      "nativeSeconds": 0.9517,
+      "tempo": 1.0345
+    },
+    {
+      "file": "n481.wav",
+      "seconds": 0.8986,
+      "nativeSeconds": 0.8986,
+      "tempo": 1.0
+    },
+    {
+      "file": "n482.wav",
+      "seconds": 0.8014,
+      "nativeSeconds": 0.8014,
+      "tempo": 1.0
+    },
+    {
+      "file": "n483.wav",
+      "seconds": 0.9184,
+      "nativeSeconds": 1.0999,
+      "tempo": 1.1955
+    },
+    {
+      "file": "n484.wav",
+      "seconds": 0.9249,
+      "nativeSeconds": 1.0585,
+      "tempo": 1.1506
+    },
+    {
+      "file": "n485.wav",
+      "seconds": 0.9089,
+      "nativeSeconds": 1.1861,
+      "tempo": 1.2893
+    },
+    {
+      "file": "n486.wav",
+      "seconds": 0.9145,
+      "nativeSeconds": 0.9787,
+      "tempo": 1.0638
+    },
+    {
+      "file": "n487.wav",
+      "seconds": 0.9213,
+      "nativeSeconds": 1.0544,
+      "tempo": 1.1461
+    },
+    {
+      "file": "n488.wav",
+      "seconds": 0.914,
+      "nativeSeconds": 1.0068,
+      "tempo": 1.0944
+    },
+    {
+      "file": "n489.wav",
+      "seconds": 0.9224,
+      "nativeSeconds": 1.114,
+      "tempo": 1.2109
+    },
+    {
+      "file": "n490.wav",
+      "seconds": 0.8804,
+      "nativeSeconds": 0.8804,
+      "tempo": 1.0
+    },
+    {
+      "file": "n491.wav",
+      "seconds": 0.8189,
+      "nativeSeconds": 0.8189,
+      "tempo": 1.0
+    },
+    {
+      "file": "n492.wav",
+      "seconds": 0.6392,
+      "nativeSeconds": 0.6392,
+      "tempo": 1.0
+    },
+    {
+      "file": "n493.wav",
+      "seconds": 0.9252,
+      "nativeSeconds": 1.0451,
+      "tempo": 1.136
+    },
+    {
+      "file": "n494.wav",
+      "seconds": 0.9243,
+      "nativeSeconds": 1.0397,
+      "tempo": 1.1301
+    },
+    {
+      "file": "n495.wav",
+      "seconds": 0.9175,
+      "nativeSeconds": 1.0496,
+      "tempo": 1.1409
+    },
+    {
+      "file": "n496.wav",
+      "seconds": 0.9206,
+      "nativeSeconds": 1.0585,
+      "tempo": 1.1506
+    },
+    {
+      "file": "n497.wav",
+      "seconds": 0.9129,
+      "nativeSeconds": 1.1624,
+      "tempo": 1.2635
+    },
+    {
+      "file": "n498.wav",
+      "seconds": 0.8988,
+      "nativeSeconds": 0.8988,
+      "tempo": 1.0
+    },
+    {
+      "file": "n499.wav",
+      "seconds": 0.9152,
+      "nativeSeconds": 1.0357,
+      "tempo": 1.1258
+    },
+    {
+      "file": "n500.wav",
+      "seconds": 0.4965,
+      "nativeSeconds": 0.4965,
+      "tempo": 1.0
+    },
+    {
       "file": "ready.wav",
       "seconds": 2.0722,
       "nativeSeconds": 2.0722,
@@ -1830,5 +3030,15 @@
       "nativeSeconds": 2.7892,
       "tempo": 1.0
     }
+  ],
+  "maxSeconds": 500,
+  "durationPresets": [
+    30,
+    60,
+    100,
+    200,
+    300,
+    400,
+    500
   ]
 }

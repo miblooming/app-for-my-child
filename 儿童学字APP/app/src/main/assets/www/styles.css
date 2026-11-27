@@ -24,3 +24,32 @@ main{max-width:1040px;margin:0 auto;padding:26px 28px 110px}.eyebrow{font-size:1
 .detail-learning{display:flex;align-items:center;gap:11px;width:100%;padding:12px;margin:0 0 15px;text-align:left;background:#edf2e6;border:1px solid #dce5d2;border-radius:13px;color:var(--dark)}.detail-learning-icon{display:flex;color:#638358}.detail-learning-icon svg{width:26px;height:26px}.detail-learning-content{min-width:0;flex:1}.detail-learning-content b{display:block;font-size:13px;line-height:1.7}.detail-learning-content b>span{font-size:11px;font-weight:400;margin-left:8px;color:#739168;overflow-wrap:anywhere}.detail-learning-content small{display:block;font-size:11px;line-height:1.8;overflow-wrap:anywhere;color:#7e8d73}.detail-learning-content [data-audio-hint]{font-size:10px;color:#8a987e}.detail-learning-sound{display:flex;flex-shrink:0;color:#64865a}.detail-learning-sound svg{width:20px;height:20px}.detail-learning.speaking{border-color:#47865e;box-shadow:0 0 0 2px #88b16c32}.detail-learning.speaking [data-audio-hint]{color:var(--green)}
 
 .grid-toolbar .search{min-width:0}
+
+.test-options{flex-wrap:wrap}.test-count-control{display:flex;align-items:center;gap:8px;color:#79876e;white-space:nowrap}.test-count-control .filter{min-width:32px;padding:7px 9px}.test-count-control .segments{gap:3px}
+
+.bottom-nav .nav-item{width:20%;min-width:0}.letter-test-grid .character-cell{font-family:"Microsoft YaHei",sans-serif;font-size:24px}.letter-test-grid .character-cell .count{font-size:10px}.detail-learning>svg{width:22px;height:22px;flex-shrink:0}@media(max-width:600px){.bottom-nav .nav-item{font-size:10px}.letter-test-grid .character-cell{font-size:22px}}
+
+/* Unmodified SIL Andika: default single-storey a/g and complete Pinyin diacritics. */
+@font-face{font-family:ZiyaPinyin;src:url("fonts/Andika-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block}
+.pinyin,.pinyin-text,.phonetic-example,.pinyin-tip,.tone-strip,.detail-word small,.detail-learning-content b>span,body[data-page=letters] .floating-letter{font-family:ZiyaPinyin,"Microsoft YaHei",sans-serif;font-weight:400;font-feature-settings:"ss01" 0,"ss13" 0,"ss14" 0}
+.pinyin-grid{display:inline-block;max-width:100%;line-height:0;vertical-align:middle;font-weight:400}
+.pinyin-writing{display:block;width:100%;height:auto;overflow:visible;fill:none;stroke:none}
+.pinyin-writing .pinyin-rules{fill:none;stroke:#a4b6c4;stroke-width:.8;stroke-linecap:butt;vector-effect:non-scaling-stroke}
+.pinyin-writing text{font-family:ZiyaPinyin,sans-serif;font-weight:400;font-size:39.384615px;font-style:normal;font-feature-settings:"ss01" 0,"ss13" 0,"ss14" 0;letter-spacing:0;fill:currentColor;stroke:none}
+.letter-test-grid .character-cell>.pinyin-grid{width:calc(100% - 10px);margin:0 5px 14px;pointer-events:none}
+.phonetic-card .phonetic-symbol{display:block;width:calc(100% - 8px);max-width:100px;line-height:0}
+.phonetic-symbol>.pinyin-grid{width:100%}
+.phonetic-card{min-height:110px;gap:5px}
+.phonetic-example{display:flex;align-items:center;justify-content:center;gap:3px;line-height:1.3}
+.phonetic-example .pinyin-grid{height:24px;width:auto}
+.phonetic-example .pinyin-writing{height:100%;width:auto}
+.pinyin .pinyin-grid{height:28px;width:auto}
+.pinyin .pinyin-writing{height:100%;width:auto;max-width:100%}
+.pinyin-detail{display:block;width:140px;max-width:55%;flex:none}
+.tone-strip b>.pinyin-grid{width:100%;max-width:76px}
+@media(max-width:600px){.phonetic-card{min-height:105px}.study-card .pinyin{margin-bottom:3px}.study-card .pinyin .pinyin-grid{height:26px}}
+
+.letter-test-grid .character-cell{padding:0;aspect-ratio:.9}
+.study-card .pinyin{display:flex!important;align-items:center;line-height:0}
+.detail-learning-content b>.pinyin-text{font-size:inherit;margin-left:0;color:inherit}
+@media(max-width:600px) and (max-height:680px){.study-card{padding-top:6px;padding-bottom:6px}.study-card .pinyin{margin-bottom:2px}.study-card .pinyin .pinyin-grid{height:24px}}

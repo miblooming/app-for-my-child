@@ -1,0 +1,24 @@
+落子音效 / Move sound
+
+flip-piece.ogg, from GNOME Reversi (Iagno) 3.38.1.
+Copied byte-for-byte from usr/share/iagno/sounds/flip-piece.ogg in the Ubuntu
+24.04 iagno package 1:3.38.1-2build2. The same file is available in the
+corresponding source archive under data/sounds/flip-piece.ogg.
+Copyright 2014–2015 Arnaud Bonatti, 2013–2015 Michael Catanzaro,
+2010–2013 Robert Ancell, and 1998–2008 Ian Peters, as listed in the package.
+Licensed under GPL-3.0-or-later. See iagno-GPL-3.0.txt.
+Package: https://packages.ubuntu.com/noble/iagno
+Source: https://archive.ubuntu.com/ubuntu/pool/universe/i/iagno/iagno_3.38.1.orig.tar.xz
+
+背景音乐 / Background music
+
+“Gymnopedie No. 1” (ISRC USUAN1100787), composed by Erik Satie and
+performed by Kevin MacLeod (incompetech.com).
+Licensed under Creative Commons Attribution 4.0 International.
+The recording is bundled as downloaded and played at a lower volume in the app.
+Recording: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100787
+License: https://creativecommons.org/licenses/by/4.0/
+
+语音播报 / Announcements
+
+AI-generated voice produced locally with Qwen3-TTS and the Serena preset.

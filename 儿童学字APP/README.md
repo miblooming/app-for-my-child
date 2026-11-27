@@ -2,15 +2,17 @@
 
 用于练习认字：把 2,500 个常用汉字做成可标记、可听读、可反复复习的字卡，帮助孩子逐步积累认识的汉字。
 
-当前版本：1.4.0。Android WebView 宿主加本地 HTML / CSS / JavaScript，最低支持 Android 6.0（API 23），建议使用较新的 Android System WebView。完全离线，无需注册和网络权限。
+当前版本：1.5.1。Android WebView 宿主加本地 HTML / CSS / JavaScript，最低支持 Android 6.0（API 23），建议使用较新的 Android System WebView。完全离线，无需注册和网络权限。
 
-本机最新版位于 `交付文件/字芽识字-v1.4.0.apk`，可覆盖安装并保留记录。此前公开发布版本：[GitHub Release · 字芽识字 v1.3.1](https://github.com/miblooming/app-for-my-child/releases/tag/ziya-v1.3.1)。在 Assets 中下载 `ZiyaKids-v1.3.1.apk`，手机打开安装；同页提供 SHA-256 校验文件。更新前建议先导出识字记录备份。
+本机最新版位于 `交付文件/字芽识字-v1.5.1.apk`，可覆盖安装并保留记录。此前公开发布版本：[GitHub Release · 字芽识字 v1.3.1](https://github.com/miblooming/app-for-my-child/releases/tag/ziya-v1.3.1)。在 Assets 中下载 `ZiyaKids-v1.3.1.apk`，手机打开安装；同页提供 SHA-256 校验文件。更新前建议先导出识字记录备份。
 
 ## 主要功能
 
 - **识字测试**：轻点汉字标记本轮认识，再点撤销；同字同轮只累计一次。支持新一轮、重置本轮、认识 / 待认识筛选和汉字 / 拼音搜索。
+- **字母测试**：主导航第二项，23 个声母与 24 个韵母随机混排；每轮重新打乱，同轮重开保留顺序。独立记录认识状态、累计次数与轮次，支持发音、长按听音、热力图、排除次数、搜索、重置与备份。
+- **拼音字形与格线**：内置教学字体，a、g 使用单层字形；字母测试、声母韵母表、长按详情及学字拼音均显示四线三格，字体与许可随安装包离线提供。
 - **测试发音**：搜索框旁的“发音”开关默认关闭；开启后标记认识立即播放该字的读字、读词教学音，撤销不播放。开关会保存到记录与备份中。
-- **识字记录**：跨轮累计认识次数，热力图显示熟悉程度，可隐藏累计认识次数大于等于 N 的字，N=1 时只保留从未认识的字。
+- **识字记录**：跨轮累计认识次数，热力图显示熟悉程度，测试页可直接点选 3、4、5、5+ 次，分别排除累计认识 3 次及以上、4 次及以上、5 次及以上、超过 5 次的字，也可选择全部。
 - **五字学习**：按笔画由少到多排列，每组 5 字；显示拼音、笔画和常用组词，点击播放“字 → 词语”。支持笔画筛选、按累计次数跳过和跳转分组。
 - **长按学字**：测试页长按汉字查看详情并听读，听读不会增加认识次数。
 - **声母、韵母**：23 个声母和 24 个韵母卡片，点击播放发音。
@@ -26,6 +28,8 @@
 | `app/src/main/java/cn/ziya/kids/VoicePlayer.java` | Android 离线音频播放 |
 | `app/src/main/assets/www/` | 页面、样式、识字记录逻辑、字库与音频 |
 | `app/src/main/assets/www/audio/` | 2,500 条字词朗读和 47 条拼音发音 MP3 |
+| `app/src/main/assets/www/phonetics.js` | 两种拼音表与字母测试共用的 47 项资料 |
+| `app/src/main/assets/www/state-store.js` | 单项增量持久化与旧记录恢复 |
 | `data/characters.json` | 完整的 2,500 字学习资料，用于校验 |
 | `audio/asset-manifest.json` | 成品音频文本、时长、大小、SHA-256 |
 | `audio/sources/` | TTS 生成记录与拼音录音来源清单 |
@@ -48,7 +52,7 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 
 将示例路径替换为本机实际位置。脚本也支持 `ANDROID_HOME`，SDK 未配置时尝试 Windows 默认 SDK 目录；JDK 未配置时尝试 PATH 和 Android Studio 的 JBR。
 
-脚本会运行逻辑和数据测试、验证 2,547 条音频的内容哈希，再编译、打包、对齐、生成开发签名并验签。输出为 `build/ZiyaKids-v1.4.0.apk` 和 `交付文件/字芽识字-v1.4.0.apk`，均不提交到 Git。开发密钥保存在被忽略的 `signing/`，正式发布请使用自己的发布签名。验证通过后交付目录只保留最新版 APK；历史开发资料、源码压缩包与校验清单存放在 `build/Codex开发资料/`。构建不需要运行语音模型，也不需要安装 Python 第三方依赖。
+脚本会运行逻辑和数据测试、验证 2,547 条音频的内容哈希，再编译、打包、对齐、生成开发签名并验签。输出为 `build/ZiyaKids-v1.5.1.apk` 和 `交付文件/字芽识字-v1.5.1.apk`，均不提交到 Git。开发密钥保存在被忽略的 `signing/`，正式发布请使用自己的发布签名。验证通过后交付目录只保留最新版 APK；历史开发资料、源码压缩包与校验清单存放在 `build/Codex开发资料/`。构建不需要运行语音模型，也不需要安装 Python 第三方依赖。
 
 ## 预览和测试
 
@@ -56,8 +60,8 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 
 ```powershell
 # 逻辑、数据与播放控制测试
-node --test tests/model.test.cjs tests/data.test.cjs tests/learning.test.cjs tests/audio.test.cjs tests/test-screen.test.cjs
-python -X utf8 tools/validate-audio.py
+node --test tests/model.test.cjs tests/data.test.cjs tests/learning.test.cjs tests/audio.test.cjs tests/test-screen.test.cjs tests/letters.test.cjs tests/storage.test.cjs
+python -B -X utf8 tools/validate-audio.py
 
 # 浏览器预览，只监听本机
 python -m http.server 8765 --bind 127.0.0.1 --directory app/src/main/assets/www
@@ -73,7 +77,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -X utf8 tests/ui_test.py
 ```
 
-界面测试覆盖点读中断、不误计数、记录持久化、次数筛选、分组与小屏布局。报告写入 `build/ui-test-report.json`，截图写入 `build/Codex开发资料/界面预览/`。Android 的安装、文件选择器、系统栏和实际扬声器播放仍需真机验证。
+执行 `tests/ui_test.py` 与 `tests/letters_ui_test.py`，报告会合并到 `build/ui-test-report.json`。界面测试覆盖点读中断、不误计数、记录持久化、次数筛选、分组与小屏布局。报告写入 `build/ui-test-report.json`，截图写入 `build/Codex开发资料/界面预览/`。Android 的安装、文件选择器、系统栏和实际扬声器播放仍需真机验证。
 
 ## 数据和许可
 

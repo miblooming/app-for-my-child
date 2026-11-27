@@ -41,3 +41,7 @@
 ## 编程小镇框架
 
 编程小镇使用 Phaser 3.90.0、eventemitter3、Capacitor Core 和 Android 6.2.1，保留各自 MIT 许可证。完整版权与许可文本见 `儿童编程/THIRD_PARTY_NOTICES.md`，同时随 APK 与网页版打包。Gradle Wrapper 的第三方许可见 `儿童编程/android/gradle/wrapper/`；构建工具、SDK/JDK、Node 依赖目录与模型权重不随源码分发。
+
+## 学字 APP 拼音教学字体
+
+儿童学字APP 内置 SIL Andika 7.000 Regular（未修改的 WOFF2），用于单层 a、g 与拼音声调字形，来源为 <https://software.sil.org/andika/>。字体采用 SIL Open Font License 1.1，完整版权与许可随字体保存在 `儿童学字APP/app/src/main/assets/www/licenses/ANDIKA-OFL.txt`，亦可在 APP 中离线查看。来源及文件校验信息见 `儿童学字APP/data/pinyin-font.json`。
