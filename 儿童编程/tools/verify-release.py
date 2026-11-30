@@ -28,7 +28,7 @@ def main():
         for name in ['LICENSE', 'NOTICE.md', 'THIRD_PARTY_NOTICES.md']:
             assert android.read('assets/public/' + name) == (ROOT / name).read_bytes()
             assert browser.read(name) == (ROOT / name).read_bytes()
-        assert b'PolyForm Noncommercial License 1.0.0' in browser.read('LICENSE')
+        assert b'MIT License' in browser.read('LICENSE')
         for names in [android.namelist(), browser.namelist()]:
             assert not any(n.endswith(('.jks', '.keystore', 'signing.properties', '.ts', '.map')) or 'node_modules/' in n for n in names)
     source = ROOT / '开发资料' / '源码包' / f'奇想编程小镇-v{VERSION}-源码.zip'

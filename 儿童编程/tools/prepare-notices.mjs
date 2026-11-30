@@ -5,7 +5,7 @@ import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const sections=[`# Third-party notices
 
-Wonder Town original software and accompanying original artwork, levels and documentation are licensed under PolyForm Noncommercial 1.0.0. See LICENSE and NOTICE.md. Third-party components retain their own licenses below.
+Wonder Town original software and accompanying original artwork, levels and documentation are licensed under the MIT License. See LICENSE and NOTICE.md. Third-party components retain their own licenses below.
 
 The illustrations and icons are original SVG code. No Minecraft or Code.org artwork is included.
 

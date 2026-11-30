@@ -2,7 +2,7 @@
 
 面向儿童的离线可视化编程游戏，支持 Android 和网页。当前版本 **v1.6.0**，包含 20 个单人关卡、10 个双人关卡、4 位动物伙伴及 53 段统一快乐童声。无需账号，无广告、内购或游戏中的外部请求。
 
-原创内容采用 **[PolyForm Noncommercial 1.0.0 非商业许可证](LICENSE)**；商业用途需另行授权。第三方组件保留原许可，详见 [NOTICE.md](NOTICE.md) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+原创内容采用 **[MIT License](LICENSE)**，允许商业使用，分发时须保留版权声明与许可文本。第三方组件保留原许可，详见 [NOTICE.md](NOTICE.md) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 下载与玩法
 

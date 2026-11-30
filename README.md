@@ -2,7 +2,7 @@
 
 为孩子制作的三个应用：倒计时练习时间感、识字卡片练习认字、编程小镇体验方向、判断、重复与协作。均可离线使用，无需注册，无广告。
 
-当前版本采用 **PolyForm Noncommercial 1.0.0 非商业许可证**，商业用途需单独授权。适用范围见 [NOTICE.md](NOTICE.md)。
+当前版本采用 **[MIT License](LICENSE)**，允许商业使用。适用范围及第三方资源例外见 [NOTICE.md](NOTICE.md)。
 
 | 目录 | 应用 | 主要用途 |
 | --- | --- | --- |
@@ -61,7 +61,7 @@ Windows 构建脚本会在本地生成开发签名密钥，并写入被 Git 忽�
 
 ## 许可与资源来源
 
-当前仓库的原创软件及随附原创内容采用 [PolyForm Noncommercial 1.0.0](LICENSE)，允许许可证列明的非商业等用途；商业用途需单独授权。这是非商业许可的公开源码项目。第三方资源的来源、许可和例外范围见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)、[学字 APP 数据来源与许可](儿童学字APP/数据来源与许可.md) 及 [编程小镇第三方说明](儿童编程/THIRD_PARTY_NOTICES.md)。
+当前仓库的原创软件及随附原创内容采用 [MIT License](LICENSE)，允许使用、修改、分发和商业使用；分发时须保留版权声明与许可文本。第三方资源的来源、许可和例外范围见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)、[学字 APP 数据来源与许可](儿童学字APP/数据来源与许可.md) 及 [编程小镇第三方说明](儿童编程/THIRD_PARTY_NOTICES.md)。
 
 Unicode 笔画资料、pypinyin 拼音资料及 Phaser、Capacitor 等依赖保留原许可。字词朗读、倒计时报数和编程小镇童声为 Qwen3-TTS 生成的 AI 合成语音，模型权重未随仓库发布。学字 APP 的 47 段声母、韵母录音来自 cmguo/PinYinSound；截至本次整理，上游未声明许可证，不能依据本项目的许可证取得这些录音的授权。
 

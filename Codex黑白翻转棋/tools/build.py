@@ -56,7 +56,7 @@ def build_apk():
         apk.write(BUILD / 'dex' / 'classes.dex', 'classes.dex')
         apk.write(REPO / 'LICENSE', 'assets/LICENSE.txt')
         apk.writestr('assets/NOTICE.txt', 'Copyright (c) 2026 miblooming\n'
-                     'Licensed under the PolyForm Noncommercial License 1.0.0. See LICENSE.txt.\n')
+                     'Licensed under the MIT License. See LICENSE.txt.\n')
     run(tools / 'zipalign.exe', '-f', '4', 'build/unsigned.apk', 'build/aligned.apk')
 
     signing = ROOT / 'signing'
